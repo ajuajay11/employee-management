@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="/css/index.css" />
+  </head>
+  <body>
+     <header class="header">
+      <div style="display: flex; justify-content: space-between">
+        <img width="150px" src="./assets/images/suadeo_logo.jpg" alt="" />
+        <div>
+          <h1>Employee Management System</h1>
+        </div>
+      </div>
+    </header>
+
+     <div class="layout">
+       <aside class="sidebar">
+        <ul>
+          <li>Dashboard</li>
+          <li>Employees</li>
+          <li>Departments</li>
+          <li>Settings</li>
+        </ul>
+      </aside>
+
+       <main class="content" id="content">
+        <button id="openModal" class="addEmp">Add Employee</button>
+
+        <div id="table" class="table"></div>
+      </main>
+    </div>
+    
+   <div class="modal" id="modal">
+    <div class="modal-content">
+      <h3>Add Employee</h3>
+
+      <input id="name" placeholder="Name" />
+      <input id="email" placeholder="Email" />
+      <input id="role" placeholder="Role" />
+      <input id="department" placeholder="Department" />
+
+      <button id="saveEmployee" class="btn-save">Save</button>
+      <button id="closeModal" class="btn-cancel">Cancel</button>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+
+    <script type="module" src="./js/app.js"></script>
+    </body>
+</html>
